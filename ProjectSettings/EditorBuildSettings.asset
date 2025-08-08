@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MENUU.unity
+    guid: d0c7aa6592816f84991179df36503269
+  - enabled: 1
+    path: Assets/Scenes/MENU2.unity
+    guid: f4412e3b4cf3f674aa259f95bf467ddf
+  - enabled: 1
+    path: Assets/Scenes/credit.unity
+    guid: 0649719663b26374db870f04535db736
+  - enabled: 1
+    path: Assets/Scenes/credit2.unity
+    guid: c12db811d41f45a45a3d40560e7db0a4
+  - enabled: 1
+    path: Assets/Scenes/MENU3.unity
+    guid: f9e34263163d28842b414b346c8a01b2
+  - enabled: 1
+    path: Assets/Scenes/Cutscene.unity
+    guid: ce33bb6c20dd7314a9e07506376bd995
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: f2317f8b1f45bba448a2ff8650aa2c34
+  - enabled: 1
+    path: Assets/Scenes/DesertRun.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/MENU4.unity
+    guid: e5863f205acfcd8489bf6e47979f205d
+  - enabled: 1
+    path: Assets/Scenes/SnowScenes.unity
+    guid: 9733c0ad13b483c4caf35b4089a6fdc8
+  - enabled: 1
+    path: Assets/Scenes/MENU5.unity
+    guid: 1602a6215e43dcd49bb974d7171abbc4
+  - enabled: 1
+    path: Assets/Scenes/Hutan.unity
+    guid: 34341873d3e4ee848850a2e1123414d4
+  - enabled: 1
+    path: Assets/Scenes/MENU AKHIR.unity
+    guid: 4c6c99ecdc01bef4ba29ea8346ce4269
+  m_configObjects: {}
